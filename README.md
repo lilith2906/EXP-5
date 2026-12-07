@@ -2,7 +2,7 @@
 
 | Name: LILITH ADITHYA P| | Reg. No.: 26017006 | |
 |---|---|---|---|
-| Date: 5/12/2026 | | Batch / Section: B.E CSE | |
+| Date: 18/11/2026 | | Batch / Section: B.E CSE | |
 
 ---
 
